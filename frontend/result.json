@@ -1,0 +1,104 @@
+{
+  "top_picks": [
+    {
+      "rank": 1,
+      "trim_id": "camry-2025-se-hybrid-fwd",
+      "score": 85,
+      "msrp_usd": 29400,
+      "why": "Sedan body type preferred (30), good hybrid city mpg (41 miles city mpg) for commuting (15 points for wireless Apple CarPlay), has blind spot monitor (10), adaptive cruise control (strong safety/comfort), AWD not present but FWD accepted given sedan preference and heavy daily miles (minor penalty)",
+      "key_matches": [
+        "Sedan body type",
+        "Hybrid fuel type",
+        "Wireless Apple CarPlay",
+        "Adaptive cruise control",
+        "Blind spot monitor",
+        "Heated front seats (via package)"
+      ],
+      "image": "https://www.edmunds.com/assets/m/cs/bltbbff540b92693b75/662030c5ad926e2c14a4ab9d/2025_Toyota_Camry_9_1600.jpg"
+    },
+    {
+      "rank": 2,
+      "trim_id": "prius-2025-xle-awd",
+      "score": 72,
+      "msrp_usd": 32750,
+      "why": "Good AWD hybrid hatchback with outstanding city mpg (52), blind spot monitor missing but adaptive cruise control and heated seats present, no wireless Apple CarPlay so some points lost, SUV not preferred body type, good comfort options",
+      "key_matches": [
+        "AWD",
+        "Hybrid fuel type",
+        "Adaptive cruise control",
+        "Heated front seats"
+      ],
+      "image": "https://hips.hearstapps.com/hmg-prod/images/2023-toyota-prius-front-three-quarters-in-motin-3-1670948359.jpg?crop=0.726xw:0.613xh;0.147xw,0.337xh&resize=1200:*"
+    },
+    {
+      "rank": 3,
+      "trim_id": "rav4h-2025-xle-hybrid-awd",
+      "score": 70,
+      "msrp_usd": 34300,
+      "why": "SUV body type preferred (30 points), AWD hybrid with strong city mpg, heated seats and blind spot monitor included, adaptive cruise control present, but lacks wireless Apple CarPlay, price well under target",
+      "key_matches": [
+        "SUV body type",
+        "AWD",
+        "Hybrid fuel type",
+        "Adaptive cruise control",
+        "Blind spot monitor",
+        "Heated front seats"
+      ],
+      "image": "https://media.ed.edmunds-media.com/toyota/rav4-plug-in-hybrid/2025/oem/2025_toyota_rav4-plug-in-hybrid_4dr-suv_xse_fq_oem_1_1600.jpg"
+    },
+    {
+      "rank": 4,
+      "trim_id": "camry-2025-xse-hybrid-fwd",
+      "score": 67,
+      "msrp_usd": 34600,
+      "why": "Sedan body and hybrid fit preferences, adaptive cruise control present, lacks wireless Apple CarPlay, good mpg but less city efficient vs SE Hybrid, no blind spot monitor",
+      "key_matches": [
+        "Sedan body type",
+        "Hybrid fuel type",
+        "Adaptive cruise control"
+      ],
+      "image": "https://cdn.jdpower.com/ArticleImages/JDP_2025%20Toyota%20Camry%20XSE%20Ocean%20Gem%20Front%20Quarter%20View.jpg"
+    },
+    {
+      "rank": 5,
+      "trim_id": "highlander-2025-limited-hybrid-awd",
+      "score": 64,
+      "msrp_usd": 48000,
+      "why": "SUV with AWD hybrid and good mpg, panoramic roof and heated/ventilated seats add comfort, lacks wireless Apple CarPlay and blind spot monitor, price is above ideal range, suitable for storm conditions",
+      "key_matches": [
+        "SUV body type",
+        "AWD",
+        "Hybrid fuel type",
+        "Heated seats",
+        "Panoramic roof"
+      ],
+      "image": "https://media.ed.edmunds-media.com/toyota/grand-highlander-hybrid/2025/oem/2025_toyota_grand-highlander-hybrid_4dr-suv_max-limited_fq_oem_1_1600.jpg"
+    }
+  ],
+  "alternates": [
+    {
+      "trim_id": "rav4h-2025-limited-hybrid-awd",
+      "why": "SUV AWD hybrid with panoramic roof and leather seats, but lacks wireless Apple CarPlay and priced higher than ideal"
+    },
+    {
+      "trim_id": "prius-2025-limited-awd",
+      "why": "AWD hybrid with heated seats and adaptive cruise control, but no wireless Apple CarPlay and not a preferred body type (Hatchback)"
+    }
+  ],
+  "debug": {
+    "weights": {
+      "body_type_pref": 30,
+      "price_fit": 20,
+      "use_case": 25,
+      "requested_features": 15,
+      "comfort_safety_extras": 10
+    },
+    "notes": [
+      "User prefers sedan and elegant refined style, but AWD and hybrid taken into account for heavy rain and long daily commute.",
+      "Wireless Apple CarPlay critical for requested features; trims lacking it penalized.",
+      "Price preference was no preference, so less penalty for pricing over or under.",
+      "Heated seats and blind spot monitoring strongly weighted under comfort/safety.",
+      "AWD preferred but not mandatory for sedans given user daily driving conditions."
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "question_1": {
+    "question": "What kind of roads or conditions do you often drive in?",
+    "selected_options": [
+      "Heavy rain or storms"
+    ],
+    "custom_answer": ""
+  },
+  "question_2": {
+    "question": "What do you mainly use your car for?",
+    "selected_options": [
+      "Daily commuting",
+      "Business or delivery use"
+    ],
+    "custom_answer": "I drive almost 80 miles a day"
+  },
+  "question_3": {
+    "question": "What kind of vehicle fits your lifestyle and vibe best?",
+    "selected_options": [
+      "\ud83d\ude98 Sedan & elegant \u2013 refined, comfortable, and efficient for everyday drives"
+    ],
+    "custom_answer": ""
+  },
+  "question_4": {
+    "question": "Which features would make your driving experience better?",
+    "selected_options": [
+      "Blind spot monitor \u2013 extra awareness for lane changes",
+      "Wireless Apple CarPlay \u2013 easy connection without cables"
+    ],
+    "custom_answer": "automatic trunk"
+  },
+  "question_5": {
+    "question": "What is your MSRP price preference?",
+    "selected_options": [
+      "Doesn't matter / No preference"
+    ]
+  }
+}
